@@ -29,7 +29,7 @@
     },
     "types": "./dist/cdh-vue-lib.d.ts",
     "scripts": {
-        "dev": "vite build --watch & yarn types --watch --preserveWatchOutput",
+        "dev": "concurrently --kill-others-on-fail \"vite build --watch --no-emptyOutDir\" \"yarn types --watch --preserveWatchOutput\"",
         "build": "vite build && yarn types",
         "types": "vue-tsc --emitDeclarationOnly"
     },
@@ -53,6 +53,7 @@
         "@typescript-eslint/eslint-plugin": "^8.74.0",
         "@typescript-eslint/parser": "^8.74.0",
         "@vitejs/plugin-vue": "^6.0.11",
+        "concurrently": "^10.0.7",
         "eslint": "^10.16.0",
         "eslint-config-prettier": "^10.1.9",
         "eslint-plugin-vue": "^10.13.0",
