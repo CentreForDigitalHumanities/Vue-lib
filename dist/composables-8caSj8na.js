@@ -17,9 +17,19 @@ express or implied.
 * See the Licence for the specific language governing
 permissions and limitations under the Licence.
 */
-function e(u) {
+function t(u) {
   return u.target.value;
 }
+function r(u) {
+  const e = n(u);
+  return e === null ? 0 : e;
+}
+function n(u) {
+  const e = u.target.valueAsNumber;
+  return isNaN(e) ? null : e;
+}
 export {
-  e as u
+  n,
+  t as r,
+  r as t
 };
