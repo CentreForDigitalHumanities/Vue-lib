@@ -17,17 +17,9 @@ express or implied.
 * See the Licence for the specific language governing
 permissions and limitations under the Licence.
 */
-import { u as s } from "./useInputValue-e686f6e9.js";
-function r(e) {
-  const u = n(e);
-  return u === null ? 0 : u;
-}
-function n(e) {
-  const u = e.target.valueAsNumber;
-  return isNaN(u) ? null : u;
-}
+import { n as e, r as s, t as r } from "./composables-8caSj8na.js";
 export {
   s as useInputValue,
   r as useInputValueAsNumber,
-  n as useInputValueAsNumberOrNull
+  e as useInputValueAsNumberOrNull
 };

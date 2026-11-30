@@ -24,46 +24,30 @@ npm install git+https://github.com/CentreForDigitalHumanities/Vue-lib.git#v0.5.8
 
 ## Interactive demo
 
-The components can be tested interactively by running the Nuxt application in the `vue-lib-doc` directory.
+The Nuxt application in `vue-lib-doc` uses an alias to the library's package
+in the parent directory. Its exports resolve to `dist`, without creating a
+recursive link under `node_modules`. The published library includes only `dist`
+and `src`, not the documentation app.
 
-To do this, follow these steps:
+With Node 26 and Yarn 1, install and start the library watcher from the
+repository root:
 
-1. Clone the repository to your local machine:
-   ```bash
-   git clone https://github.com/CentreForDigitalHumanities/Vue-lib
-   ```
+```bash
+yarn install
+yarn dev
+```
 
-2. Navigate to the `vue-lib-doc` directory:
-   ```bash
-    cd Vue-lib/vue-lib-doc
-    ```
-3. Install the dependencies:
+In a second terminal, install and start the documentation app:
 
-    As an NPM user:
-    ```bash
-    npm install
-    ```
+```bash
+cd vue-lib-doc
+yarn install
+yarn dev
+```
 
-    As a Yarn user:
-    ```bash
-    yarn install
-    ```
-
-4. Start the development server:
-
-    As an NPM user:
-    ```bash
-    npm run dev
-    ```
-
-    As a Yarn user:
-    ```bash
-    yarn dev
-    ```
-
-5. Open your web browser and navigate to `http://localhost:3000` to view the interactive demo of the components.
-
-
-
+Open `http://localhost:3000` to view the interactive demo. Keep the library
+watcher running so changes to the library are rebuilt in `dist`. For a
+one-off documentation build, run `yarn build` in the repository root before
+running `yarn build` in `vue-lib-doc`.
 
 

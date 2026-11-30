@@ -1,24 +1,13 @@
 import type { FilterDefinition, FilterValue } from "../types";
-declare const _default: import("vue").DefineComponent<import("vue").ExtractPropTypes<{
-    filter: {
-        type: import("vue").PropType<FilterDefinition>;
-        required: true;
-    };
-    value: {
-        type: import("vue").PropType<FilterValue>;
-    };
-}>, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {
-    "update:value": (value: FilterValue) => void;
-}, string, import("vue").PublicProps, Readonly<import("vue").ExtractPropTypes<{
-    filter: {
-        type: import("vue").PropType<FilterDefinition>;
-        required: true;
-    };
-    value: {
-        type: import("vue").PropType<FilterValue>;
-    };
-}>> & Readonly<{
+interface Props {
+    filter: FilterDefinition;
+    value?: FilterValue;
+}
+declare const __VLS_export: import("vue").DefineComponent<Props, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {} & {
+    "update:value": (value: FilterValue) => any;
+}, string, import("vue").PublicProps, Readonly<Props> & Readonly<{
     "onUpdate:value"?: ((value: FilterValue) => any) | undefined;
-}>, {}, {}, {}, {}, string, import("vue").ComponentProvideOptions, true, {}, any>;
+}>, {}, {}, {}, {}, string, import("vue").ComponentProvideOptions, false, {}, any>;
+declare const _default: typeof __VLS_export;
 export default _default;
 //# sourceMappingURL=Filter.vue.d.ts.map

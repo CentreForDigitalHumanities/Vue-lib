@@ -30,7 +30,7 @@ export default defineConfig({
     plugins: [vue(), banner(COPYRIGHT_BANNER), VueI18nPlugin({})],
     resolve: {
         alias: {
-            "@": resolve(__dirname, "./src"),
+            "@": resolve(import.meta.dirname, "./src"),
         },
     },
     build: {
@@ -38,15 +38,16 @@ export default defineConfig({
         minify: "esbuild",
         lib: {
             entry: {
-                "cdh-vue-lib": resolve(__dirname, "src/cdh-vue-lib/index.ts"),
-                components: resolve(__dirname, "src/cdh-vue-lib/components.ts"),
+                "cdh-vue-lib": resolve(import.meta.dirname, "src/cdh-vue-lib/index.ts"),
+                components: resolve(import.meta.dirname, "src/cdh-vue-lib/components.ts"),
                 composables: resolve(
-                    __dirname,
+                    import.meta.dirname,
                     "src/cdh-vue-lib/composables.ts",
                 ),
             },
             formats: ["es"],
             name: "CDHVueLib",
+            cssFileName: "style",
             // the name of the output files when the build is run
             fileName: (format, entryName) => {
                 if (entryName == "cdh-vue-lib") {

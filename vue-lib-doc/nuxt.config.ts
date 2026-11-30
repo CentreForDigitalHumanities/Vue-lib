@@ -1,5 +1,11 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { resolve } from "node:path";
+
 export default defineNuxtConfig({
+    srcDir: ".",
+    alias: {
+        "cdh-vue-lib": resolve(import.meta.dirname, ".."),
+    },
     app: {
         head: {
             title: "CDH Vue Lib Documentation",
@@ -25,6 +31,19 @@ export default defineNuxtConfig({
     },
     modules: ["@nuxt/eslint"],
     css: ["@/main.scss"],
+    vite: {
+        resolve: {
+            dedupe: ["vue", "vue-i18n"],
+        },
+        css: {
+            preprocessorOptions: {
+                scss: {
+                    loadPaths: [resolve(".")],
+                    silenceDeprecations: ["if-function", "global-builtin", "import", "color-functions", "function-units"],
+                },
+            },
+        },
+    },
     build: {
         transpile: [
             "@fortawesome/vue-fontawesome",

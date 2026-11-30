@@ -1,81 +1,28 @@
-declare const _default: __VLS_WithTemplateSlots<import("vue").DefineComponent<import("vue").ExtractPropTypes<{
-    id: {
-        type: import("vue").PropType<string | null>;
-        default: null;
+interface Props {
+    id?: string | null;
+    active: boolean;
+    hasBackground?: boolean;
+    backgroundClickCloses?: boolean;
+    showCloseButton?: boolean;
+    size?: "small" | "default" | "large" | "extra-large";
+    headerColor?: string | undefined | null;
+    headerBold?: boolean;
+    centered?: boolean;
+}
+declare const __VLS_template: () => {
+    __VLS_Slots: {
+        title?: (props: {}) => any;
+    } & {
+        default?: (props: {}) => any;
+    } & {
+        footer?: (props: {}) => any;
     };
-    size: {
-        type: import("vue").PropType<"small" | "large" | "default" | "extra-large">;
-        default: string;
-    };
-    active: {
-        type: import("vue").PropType<boolean>;
-        required: true;
-    };
-    hasBackground: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    backgroundClickCloses: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    showCloseButton: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    headerColor: {
-        type: import("vue").PropType<string | null>;
-        default: string;
-    };
-    headerBold: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    centered: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-}>, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {
-    shown: () => void;
-    hidden: () => void;
-}, string, import("vue").PublicProps, Readonly<import("vue").ExtractPropTypes<{
-    id: {
-        type: import("vue").PropType<string | null>;
-        default: null;
-    };
-    size: {
-        type: import("vue").PropType<"small" | "large" | "default" | "extra-large">;
-        default: string;
-    };
-    active: {
-        type: import("vue").PropType<boolean>;
-        required: true;
-    };
-    hasBackground: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    backgroundClickCloses: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    showCloseButton: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    headerColor: {
-        type: import("vue").PropType<string | null>;
-        default: string;
-    };
-    headerBold: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    centered: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-}>> & Readonly<{
+};
+type __VLS_Slots = ReturnType<typeof __VLS_template>['__VLS_Slots'];
+declare const __VLS_base: import("vue").DefineComponent<Props, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {} & {
+    hidden: () => any;
+    shown: () => any;
+}, string, import("vue").PublicProps, Readonly<Props> & Readonly<{
     onHidden?: (() => any) | undefined;
     onShown?: (() => any) | undefined;
 }>, {
@@ -87,13 +34,11 @@ declare const _default: __VLS_WithTemplateSlots<import("vue").DefineComponent<im
     headerColor: string | null;
     headerBold: boolean;
     centered: boolean;
-}, {}, {}, {}, string, import("vue").ComponentProvideOptions, true, {}, any>, {
-    title?(_: {}): any;
-    default?(_: {}): any;
-    footer?(_: {}): any;
-}>;
+}, {}, {}, {}, string, import("vue").ComponentProvideOptions, false, {}, any>;
+declare const __VLS_export: __VLS_WithSlots<typeof __VLS_base, __VLS_Slots>;
+declare const _default: typeof __VLS_export;
 export default _default;
-type __VLS_WithTemplateSlots<T, S> = T & {
+type __VLS_WithSlots<T, S> = T & {
     new (): {
         $slots: S;
     };

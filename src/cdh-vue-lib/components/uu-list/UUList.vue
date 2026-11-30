@@ -19,24 +19,33 @@ type UUListProps = SelectiveContainerProps<T> & {
     container?: "default" | "sidebar";
 };
 
-const props = withDefaults(
-    defineProps<UUListProps>(),
-    {
-        // Provide defaults for all props the containers expect, but should not be
-        // necessary.
-        container: "default",
-        isLoading: false,
-        searchEnabled: false,
-        search: "",
-        sortEnabled: false,
-        currentSort: "",
-        sortOptions: () => [],
-        pageSizeOptions: () => [10, 25, 50],
-        pageSize: 10,
-        filtersEnabled: false,
-    },
-);
+const props = withDefaults(defineProps<UUListProps>(), {
+    // Provide defaults for all props the containers expect, but should not be
+    // necessary.
+    container: "default",
+    isLoading: false,
+    searchEnabled: false,
+    search: "",
+    sortEnabled: false,
+    currentSort: "",
+    sortOptions: () => [],
+    pageSizeOptions: () => [10, 25, 50],
+    pageSize: 10,
+    filtersEnabled: false,
+});
 const emits = defineEmits<ContainerEmits>();
+
+defineSlots<{
+    data(props: { data: T[] | undefined; isLoading: boolean }): unknown;
+    "filters-top"(props: {
+        data: T[] | undefined;
+        isLoading: boolean;
+    }): unknown;
+    "filters-bottom"(props: {
+        data: T[] | undefined;
+        isLoading: boolean;
+    }): unknown;
+}>();
 
 const containerComponent = computed(() => {
     return props.container === "sidebar" ? Sidebar : Default;
