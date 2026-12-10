@@ -6,6 +6,9 @@ to install and watch the library before starting the documentation app.
 
 ## Setup
 
+This application requires at least NodeJS 26. Higher versions may work but have
+not been tested.
+
 Install dependencies with Yarn 1:
 
 ```bash
