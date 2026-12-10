@@ -1,109 +1,41 @@
 export type BSButtonVariant = "primary" | "secondary" | "link" | "info" | "success" | "warning" | "danger" | "light" | "dark" | "blue" | "cream" | "dark-blue" | "indigo" | "purple" | "pink" | "red" | "brown" | "orange" | "yellow" | "green" | "teal" | "cyan" | "white" | "gray" | "gray-dark";
 export type BSButtonSize = "small" | "normal" | "large";
-declare const _default: __VLS_WithTemplateSlots<import("vue").DefineComponent<import("vue").ExtractPropTypes<{
-    input: {
-        type: import("vue").PropType<"reset" | "submit" | "button">;
-        default: string;
+interface Props {
+    id?: string;
+    href?: string;
+    name?: string;
+    variant?: BSButtonVariant;
+    size?: BSButtonSize;
+    outlined?: boolean;
+    active?: boolean;
+    disabled?: boolean;
+    loading?: boolean;
+    input?: "submit" | "reset" | "button";
+    newTab?: boolean;
+    cssClasses?: string;
+}
+declare const __VLS_template: () => {
+    __VLS_Slots: {
+        default?: (props: {}) => any;
+    } & {
+        default?: (props: {}) => any;
     };
-    id: {
-        type: import("vue").PropType<string>;
-    };
-    href: {
-        type: import("vue").PropType<string>;
-    };
-    name: {
-        type: import("vue").PropType<string>;
-    };
-    variant: {
-        type: import("vue").PropType<BSButtonVariant>;
-        default: string;
-    };
-    size: {
-        type: import("vue").PropType<BSButtonSize>;
-        default: string;
-    };
-    outlined: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    active: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    disabled: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    loading: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    newTab: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    cssClasses: {
-        type: import("vue").PropType<string>;
-    };
-}>, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<import("vue").ExtractPropTypes<{
-    input: {
-        type: import("vue").PropType<"reset" | "submit" | "button">;
-        default: string;
-    };
-    id: {
-        type: import("vue").PropType<string>;
-    };
-    href: {
-        type: import("vue").PropType<string>;
-    };
-    name: {
-        type: import("vue").PropType<string>;
-    };
-    variant: {
-        type: import("vue").PropType<BSButtonVariant>;
-        default: string;
-    };
-    size: {
-        type: import("vue").PropType<BSButtonSize>;
-        default: string;
-    };
-    outlined: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    active: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    disabled: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    loading: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    newTab: {
-        type: import("vue").PropType<boolean>;
-        default: boolean;
-    };
-    cssClasses: {
-        type: import("vue").PropType<string>;
-    };
-}>> & Readonly<{}>, {
-    input: "reset" | "submit" | "button";
+};
+type __VLS_Slots = ReturnType<typeof __VLS_template>['__VLS_Slots'];
+declare const __VLS_base: import("vue").DefineComponent<Props, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<Props> & Readonly<{}>, {
     variant: BSButtonVariant;
     size: BSButtonSize;
     outlined: boolean;
     active: boolean;
     disabled: boolean;
     loading: boolean;
+    input: "submit" | "reset" | "button";
     newTab: boolean;
-}, {}, {}, {}, string, import("vue").ComponentProvideOptions, true, {}, any>, {
-    default?(_: {}): any;
-}>;
+}, {}, {}, {}, string, import("vue").ComponentProvideOptions, false, {}, any>;
+declare const __VLS_export: __VLS_WithSlots<typeof __VLS_base, __VLS_Slots>;
+declare const _default: typeof __VLS_export;
 export default _default;
-type __VLS_WithTemplateSlots<T, S> = T & {
+type __VLS_WithSlots<T, S> = T & {
     new (): {
         $slots: S;
     };

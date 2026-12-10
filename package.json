@@ -29,41 +29,41 @@
     },
     "types": "./dist/cdh-vue-lib.d.ts",
     "scripts": {
-        "dev": "vite build --watch & yarn types --watch --preserveWatchOutput",
+        "dev": "concurrently --kill-others-on-fail \"vite build --watch --no-emptyOutDir\" \"yarn types --watch --preserveWatchOutput\"",
         "build": "vite build && yarn types",
         "types": "vue-tsc --emitDeclarationOnly"
     },
     "dependencies": {
-        "@fortawesome/fontawesome-svg-core": "^6.7.2",
-        "@fortawesome/free-solid-svg-icons": "^6.7.2",
-        "@fortawesome/vue-fontawesome": "^3.0.8",
+        "@fortawesome/fontawesome-svg-core": "^7.3.1",
+        "@fortawesome/free-solid-svg-icons": "^7.3.1",
+        "@fortawesome/vue-fontawesome": "^3.3.3",
         "uu-bootstrap": "git+https://github.com/UtrechtUniversity/UU-Bootstrap.git#v1.5.0-alpha.1",
-        "uuid": "^9.0.0",
-        "vue-i18n": "^11.1.10"
+        "uuid": "^14.0.3",
+        "vue-i18n": "^11.4.24"
     },
     "peerDependencies": {
         "vue": "^3.3.13"
     },
     "devDependencies": {
-        "@babel/types": "^7.22.5",
-        "@intlify/unplugin-vue-i18n": "^1.4.0",
+        "@babel/types": "^8.1.3",
+        "@intlify/unplugin-vue-i18n": "^11.2.8",
         "@popperjs/core": "^2.11.8",
-        "@types/bootstrap": "^5.2.6",
-        "@types/node": "^20.2.5",
-        "@types/uuid": "^9.0.2",
-        "@typescript-eslint/eslint-plugin": "^6.2.1",
-        "@typescript-eslint/parser": "^6.2.1",
-        "@vitejs/plugin-vue": "^4.2.3",
-        "eslint": "^8.46.0",
-        "eslint-config-prettier": "^9.0.0",
-        "eslint-plugin-vue": "^9.16.1",
-        "prettier": "^3.0.1",
-        "sass": "^1.64.2",
-        "typescript": "^5.1.6",
-        "vite": "^4.3.9",
-        "vite-plugin-banner": "^0.7.0",
+        "@types/bootstrap": "^5.2.11",
+        "@types/node": "^26.6.11",
+        "@typescript-eslint/eslint-plugin": "^8.74.0",
+        "@typescript-eslint/parser": "^8.74.0",
+        "@vitejs/plugin-vue": "^6.0.11",
+        "concurrently": "^10.0.7",
+        "eslint": "^10.16.0",
+        "eslint-config-prettier": "^10.1.9",
+        "eslint-plugin-vue": "^10.13.0",
+        "prettier": "^3.10.1",
+        "sass": "^1.108.2",
+        "typescript": "~6.0.3",
+        "vite": "^8.4.0",
+        "vite-plugin-banner": "^0.8.1",
         "vite-plugin-eslint": "^1.8.1",
-        "vue": "^3.3.13",
-        "vue-tsc": "^1.4.2"
+        "vue": "^3.5.46",
+        "vue-tsc": "^3.3.14"
     }
 }

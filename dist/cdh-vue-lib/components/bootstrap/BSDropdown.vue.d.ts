@@ -1,30 +1,23 @@
-declare const _default: __VLS_WithTemplateSlots<import("vue").DefineComponent<import("vue").ExtractPropTypes<{
-    id: {
-        type: import("vue").PropType<string | null>;
-        default: null;
+interface Props {
+    id?: string | null;
+    variant?: "primary" | "secondary" | "link" | "info" | "success" | "warning" | "danger" | "light" | "dark";
+}
+declare const __VLS_template: () => {
+    __VLS_Slots: {
+        button?: (props: {}) => any;
+    } & {
+        default?: (props: {}) => any;
     };
-    variant: {
-        type: import("vue").PropType<"primary" | "secondary" | "link" | "info" | "success" | "warning" | "danger" | "light" | "dark">;
-        default: string;
-    };
-}>, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<import("vue").ExtractPropTypes<{
-    id: {
-        type: import("vue").PropType<string | null>;
-        default: null;
-    };
-    variant: {
-        type: import("vue").PropType<"primary" | "secondary" | "link" | "info" | "success" | "warning" | "danger" | "light" | "dark">;
-        default: string;
-    };
-}>> & Readonly<{}>, {
+};
+type __VLS_Slots = ReturnType<typeof __VLS_template>['__VLS_Slots'];
+declare const __VLS_base: import("vue").DefineComponent<Props, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<Props> & Readonly<{}>, {
     id: string | null;
     variant: "primary" | "secondary" | "link" | "info" | "success" | "warning" | "danger" | "light" | "dark";
-}, {}, {}, {}, string, import("vue").ComponentProvideOptions, true, {}, any>, {
-    button?(_: {}): any;
-    default?(_: {}): any;
-}>;
+}, {}, {}, {}, string, import("vue").ComponentProvideOptions, false, {}, any>;
+declare const __VLS_export: __VLS_WithSlots<typeof __VLS_base, __VLS_Slots>;
+declare const _default: typeof __VLS_export;
 export default _default;
-type __VLS_WithTemplateSlots<T, S> = T & {
+type __VLS_WithSlots<T, S> = T & {
     new (): {
         $slots: S;
     };

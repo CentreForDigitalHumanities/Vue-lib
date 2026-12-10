@@ -17,30 +17,24 @@ express or implied.
 * See the Licence for the specific language governing
 permissions and limitations under the Licence.
 */
-import { BSButton as p, BSCard as l, BSDropdown as B, BSDropdownMultiSelect as a, BSIcon as m, BSModal as s, BSMultiSelect as n, BSPagination as d, BSRadioSelect as c, BSSelect as I, BSSidebar as U, DSCList as b, UUList as f, UUListTypes as x } from "./cdh-vue-lib.components.es.js";
-import { u as L } from "./useInputValue-e686f6e9.js";
-import { useInputValueAsNumber as N, useInputValueAsNumberOrNull as V } from "./cdh-vue-lib.composables.es.js";
-import "vue";
-import "uuid";
-import "@fortawesome/vue-fontawesome";
-import "bootstrap";
-import "vue-i18n";
+import { a as t, c as s, d as e, f as S, i as l, l as u, m as d, n as o, o as B, p as i, r, s as n, t as f, u as p } from "./cdh-vue-lib-DrPT8QaA.js";
+import { n as c, r as m, t as D } from "./composables-8caSj8na.js";
 export {
-  p as BSButton,
-  l as BSCard,
-  B as BSDropdown,
-  a as BSDropdownMultiSelect,
-  m as BSIcon,
-  s as BSModal,
+  d as BSButton,
+  i as BSCard,
+  S as BSDropdown,
+  e as BSDropdownMultiSelect,
+  p as BSIcon,
+  u as BSModal,
   n as BSMultiSelect,
-  d as BSPagination,
-  c as BSRadioSelect,
-  I as BSSelect,
-  U as BSSidebar,
-  b as DSCList,
-  f as UUList,
-  x as UUListTypes,
-  L as useInputValue,
-  N as useInputValueAsNumber,
-  V as useInputValueAsNumberOrNull
+  B as BSPagination,
+  t as BSRadioSelect,
+  s as BSSelect,
+  l as BSSidebar,
+  o as DSCList,
+  r as UUList,
+  f as UUListTypes,
+  m as useInputValue,
+  D as useInputValueAsNumber,
+  c as useInputValueAsNumberOrNull
 };
